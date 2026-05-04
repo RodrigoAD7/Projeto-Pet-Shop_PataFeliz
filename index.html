@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Landing page responsiva do PetShop Pata Feliz, com serviços, diferenciais e agendamento online.">
+    <title>Pata Feliz PetShop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="hero" id="inicio">
+        <nav class="topo" aria-label="Navegação principal">
+            <a class="marca" href="#inicio" aria-label="Pata Feliz PetShop">
+                <span class="material-symbols-outlined">pets</span>
+                <span>Pata Feliz</span>
+            </a>
+
+            <div class="menu">
+                <a href="#sobre">Sobre</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#contato">Contato</a>
+            </div>
+        </nav>
+
+        <div class="hero-conteudo">
+            <div class="hero-texto">
+                <p class="etiqueta">Pet shop e estética animal</p>
+                <h1>Cuidado completo para seu pet ficar feliz, saudável e bem tratado.</h1>
+                <p>Banho, tosa, higiene, produtos e atendimento carinhoso em uma experiência acolhedora para tutores e pets.</p>
+
+                <div class="acoes-hero">
+                    <a href="#contato" class="btn btn-primario">Agendar horário</a>
+                    <a href="#servicos" class="btn btn-secundario">Ver serviços</a>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="circulo-fundo"></div>
+                <img src="assets/pet-hero.svg" alt="">
+                <div class="selo">
+                    <strong>+1.000</strong>
+                    <span>pets atendidos</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre" class="secao sobre">
+            <div class="sobre-texto">
+                <p class="etiqueta">Sobre nós</p>
+                <h2>Um pet shop pensado para cuidar com segurança e carinho.</h2>
+                <p>O Pata Feliz nasceu para aproximar atendimento profissional, higiene de qualidade e uma relação tranquila com cada animal. Nossa proposta é oferecer serviços úteis para o dia a dia, com comunicação clara com os tutores e atenção ao bem-estar dos pets.</p>
+            </div>
+
+            <div class="indicadores" aria-label="Indicadores do pet shop">
+                <article class="indicador">
+                    <span class="material-symbols-outlined">favorite</span>
+                    <strong>+1.000</strong>
+                    <p>pets atendidos</p>
+                </article>
+                <article class="indicador">
+                    <span class="material-symbols-outlined">workspace_premium</span>
+                    <strong>5</strong>
+                    <p>anos de experiência</p>
+                </article>
+                <article class="indicador">
+                    <span class="material-symbols-outlined">schedule</span>
+                    <strong>24h</strong>
+                    <p>retorno de agendamento</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="servicos" class="secao servicos">
+            <div class="cabecalho-secao">
+                <p class="etiqueta">Serviços</p>
+                <h2>Cuidados essenciais em um só lugar.</h2>
+            </div>
+
+            <div class="grid-servicos">
+                <article class="card-servico">
+                    <span class="material-symbols-outlined icone-servico">shower</span>
+                    <h3>Banho e hidratação</h3>
+                    <p>Limpeza cuidadosa, produtos adequados e finalização cheirosa para cães e gatos.</p>
+                </article>
+
+                <article class="card-servico">
+                    <span class="material-symbols-outlined icone-servico">content_cut</span>
+                    <h3>Tosa higiênica</h3>
+                    <p>Acabamento seguro para manter conforto, higiene e mobilidade no dia a dia.</p>
+                </article>
+
+                <article class="card-servico">
+                    <span class="material-symbols-outlined icone-servico">medical_services</span>
+                    <h3>Higiene preventiva</h3>
+                    <p>Limpeza de ouvidos, corte de unhas e cuidados básicos para a saúde do pet.</p>
+                </article>
+
+                <article class="card-servico">
+                    <span class="material-symbols-outlined icone-servico">shopping_bag</span>
+                    <h3>Produtos selecionados</h3>
+                    <p>Rações, brinquedos e acessórios escolhidos para diferentes portes e rotinas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contato" class="secao contato">
+            <div class="contato-info">
+                <p class="etiqueta">Contato</p>
+                <h2>Agende uma visita para o seu melhor amigo.</h2>
+                <p>Preencha o formulário e retornaremos com a confirmação do horário. Você também pode falar conosco pelo telefone ou WhatsApp.</p>
+
+                <ul>
+                    <li><span class="material-symbols-outlined">call</span> (48) 99999-9999</li>
+                    <li><span class="material-symbols-outlined">mail</span> contato@patafeliz.com.br</li>
+                    <li><span class="material-symbols-outlined">location_on</span> Rua do Seu Pet, 77 - Bairro I Love Pet</li>
+                </ul>
+            </div>
+
+            <form id="form-contato" novalidate>
+                <h3>Solicitar agendamento</h3>
+
+                <label for="nomeTutor">Nome do tutor</label>
+                <input type="text" id="nomeTutor" name="nomeTutor" placeholder="Ex: Ana Souza" required>
+
+                <label for="emailTutor">E-mail</label>
+                <input type="email" id="emailTutor" name="emailTutor" placeholder="voce@email.com" required>
+
+                <label for="telefoneTutor">Telefone</label>
+                <input type="tel" id="telefoneTutor" name="telefoneTutor" placeholder="(48) 99999-9999" required>
+
+                <label for="nomePet">Nome do pet</label>
+                <input type="text" id="nomePet" name="nomePet" placeholder="Ex: Thor" required>
+
+                <label for="portePet">Porte do pet</label>
+                <select id="portePet" name="portePet" required>
+                    <option value="">Selecione o porte</option>
+                    <option value="pequeno">Pequeno - até 10 kg</option>
+                    <option value="medio">Médio - 11 kg a 25 kg</option>
+                    <option value="grande">Grande - acima de 25 kg</option>
+                </select>
+
+                <label for="servicoPet">Serviço desejado</label>
+                <select id="servicoPet" name="servicoPet" required>
+                    <option value="">Selecione o serviço</option>
+                    <option value="Banho e hidratação">Banho e hidratação</option>
+                    <option value="Tosa higiênica">Tosa higiênica</option>
+                    <option value="Higiene preventiva">Higiene preventiva</option>
+                    <option value="Produtos selecionados">Produtos selecionados</option>
+                </select>
+
+                <button type="submit" class="btn btn-primario">Enviar pedido</button>
+                <p id="mensagem-formulario" class="mensagem-formulario" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>&copy; 2026 Pata Feliz PetShop. Todos os direitos reservados.</p>
+        <a href="#inicio">Voltar ao topo</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
